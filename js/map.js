@@ -45,6 +45,12 @@ const sites = [
         description: "At Knepp, grazing and beaver reintroduction are shaping new wetlands, raising questions about how social values guide future licensing. At Railway Land Wildlife Trust, Lewes, chalk stream restoration created biodiverse wetlands and fosters ecocentric cultures.",
         link: "case_sussex.html"
     },
+     {
+        name: "Cairngorms, Scotland",
+        coordinates: [57.09, -3.89],
+        description: "Rewilding in the Cairngorms is shifting the landscape from heavily grazed, fragmented moorland back towards connected native woodlands, wet peatlands, and natural river systems.",
+        link: "case_sussex.html"
+    },
     {
         name: "Sør-Varanger, Northern Norway and Sápmi",
         coordinates: [69.73, 30.05],
