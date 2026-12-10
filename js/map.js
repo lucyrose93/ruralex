@@ -42,7 +42,7 @@ const sites = [
     {
         name: "Sussex, Southern UK",
         coordinates: [50.92, -0.32],
-        description: "At Knepp, grazing and beaver reintroduction are shaping new wetlands, raising questions about how social values guide future licensing. At Railway Land Wildlife Trust, Lewes, chalk stream restoration created biodiverse wetlands and fosters ecocentric cultures.",
+        description: "At Knepp Wildland, grazing and beaver reintroduction are shaping new wetlands, raising questions about how social values guide future licensing. At Lewes Railway Land Wildlife Trust, chalk stream restoration is supporting biodiverse wetlands and ecocentric cultures.",
         link: "case_sussex.html"
     },
      {
