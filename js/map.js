@@ -46,7 +46,7 @@ const sites = [
         link: "case_sussex.html"
     },
      {
-        name: "Cairngorms, Scotland",
+        name: "Cairngorms, The Scottish Highlands",
         coordinates: [57.09, -3.89],
         description: "Rewilding in the Cairngorms is shifting the landscape from heavily grazed, fragmented moorland back towards connected native woodlands, wet peatlands, and natural river systems.",
         link: "case_sussex.html"
